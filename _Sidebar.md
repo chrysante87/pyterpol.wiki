@@ -1,2 +1,2 @@
 [Home]()  
-[Grid of synthetic spectra]()  
+[Interpolation]()  
