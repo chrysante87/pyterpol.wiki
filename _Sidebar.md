@@ -1,2 +1,2 @@
-[HOME]()  
-[GRID]()  
+[Home]()  
+[Grid of synthetic spectra]()  
