@@ -1,2 +1,2 @@
 [Home]()  
-[Interpolation]()  
+[Interpolation](Interpolation)  
