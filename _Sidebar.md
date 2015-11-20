@@ -1,1 +1,1 @@
-[HOME](wiki)
+[HOME]()
