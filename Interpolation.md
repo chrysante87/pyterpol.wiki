@@ -3,7 +3,7 @@ Interpolation in a grid of synthetic spectra is the main purpose for this tool. 
 
 # Method
 The interpolation is carried out on a RECTANGULAR GRID. It is not possible to use pyterpol with other grids.
-See [Method](Method) for a more thorough description.
+See [Method](Method_interpolation) for a more thorough description.
 
 # Implementation
 The interpolation relies on two classes: SyntheticSpectrum and SyntheticGrid. The former wraps every synthetic spectrum, allows truncation, plotting, shifting in RV and rotating the observed spectrum, the latter wraps the grid of synthetic spectra and does the interpolation.
