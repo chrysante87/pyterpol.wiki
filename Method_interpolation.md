@@ -7,4 +7,6 @@ Say, we want to interpolate a point x = (teff, logg, z,..).
 
 * The interpolation is then carried out on 2D rectangular grids. The spectra fluxes are interpolated sequentially in wavelength and a second grid parameter (e.g. teff, logg, z,..). Cubic splines are used for the interpolation, but their order depends on the number of locally available grid values n. This means that the order of the spline k is equal to n-1 if n < 4 or k = 3 if n >= 4.    
 
-* The resulting spectrum is then wrapped into SyntheticSpectrum class.
+* The resulting spectrum is then wrapped into SyntheticSpectrum class.  
+
+The whole algorithm is very simple. Have a look at the [implemetation of the interpolation.](Examples_interpolation). It shows how the user should interpolate in the grid with the pyterpol. See also tests and examples, which are located in teh main directory.
