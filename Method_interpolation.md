@@ -9,4 +9,4 @@ Say, we want to interpolate a point x = (teff, logg, z,..).
 
 * The resulting spectrum is then wrapped into SyntheticSpectrum class.  
 
-The whole algorithm is very simple. Have a look at the [implemetation of the interpolation.](Examples_interpolation). It shows how the user should interpolate in the grid with the pyterpol. See also tests and examples, which are located in teh main directory.
+The whole algorithm is very simple. Have a look at the [implemetation of the interpolation.](Implemetation_interpolation). It shows how the user should interpolate in the grid with the pyterpol. See also tests and examples, which are located in teh main directory.
