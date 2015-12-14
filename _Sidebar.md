@@ -4,7 +4,7 @@
 
 [Interpolation](Interpolation)  
 * [Method](Method_interpolation)
-* [Implementation](Interpolation_implementation)
+* [Handling](Interpolation_implementation)
 * [Custom grid](Custom_grid)  
 
 [Observations](Observations)  
