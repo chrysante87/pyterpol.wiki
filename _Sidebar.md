@@ -4,8 +4,8 @@
 
 [Interpolation](Interpolation)  
 * [Method](Method_interpolation)
-* [Grid](Setting_up_grid)
-* [Examples](Examples_interpolation)  
+* [Implementation](Interpolation_implementation)
+* [Custom grid](Custom_grid)  
 
 [Observations](Observations)  
 * [Supported format](Operation_modes)  
