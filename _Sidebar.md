@@ -4,7 +4,7 @@
 * [Method](Method_interpolation)
 * [Usage](Implementation_interpolation)
 * [Examples]()
-++ [SyntheticSpectrum](example_SyntheticSpectrum)
+      + [SyntheticSpectrum](example_SyntheticSpectrum)
 
 
 [Observations](Observations)  
