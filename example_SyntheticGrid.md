@@ -17,6 +17,34 @@
     
     # The method list_modes returns string, so it has to be printed
     print sg.list_modes()
+
+List of registered modes and their properties follows:
+====================================================================================================
+mode: DEFAULT:
+directories: ['OSTAR_Z_0.5', 'OSTAR_Z_1.0', 'OSTAR_Z_2.0', 'BSTAR_Z_0.5', 'BSTAR_Z_1.0', 'BSTAR_Z_2.0', 'POLLUX_Z_1.0', 'AMBRE_Z_1.0'] 
+columns: ['FILENAME', 'TEFF', 'LOGG', 'Z']
+families: ['OSTAR', 'OSTAR', 'OSTAR', 'BSTAR', 'BSTAR', 'BSTAR', 'POLLUX', 'AMBRE']
+====================================================================================================
+mode: OSTAR:
+directories: ['OSTAR_Z_0.5', 'OSTAR_Z_1.0', 'OSTAR_Z_2.0'] 
+columns: ['FILENAME', 'TEFF', 'LOGG', 'Z']
+families: ['OSTAR', 'OSTAR', 'OSTAR']
+====================================================================================================
+mode: BSTAR:
+directories: ['BSTAR_Z_0.5', 'BSTAR_Z_1.0', 'BSTAR_Z_2.0'] 
+columns: ['FILENAME', 'TEFF', 'LOGG', 'Z']
+families: ['BSTAR', 'BSTAR', 'BSTAR']
+====================================================================================================
+mode: POLLUX:
+directories: ['POLLUX_Z_1.0'] 
+columns: ['FILENAME', 'TEFF', 'LOGG', 'Z']
+families: ['POLLUX']
+====================================================================================================
+mode: AMBRE:
+directories: ['AMBRE_Z_1.0'] 
+columns: ['FILENAME', 'TEFF', 'LOGG', 'Z']
+families: ['AMBRE']
+====================================================================================================
     
     # Now we know the modes, so we can either create the grid again
     sg = pyterpol.SyntheticGrid(mode='bstar')
@@ -38,15 +66,22 @@
     
     # we can view properties of the synthetic spectrum
     print spectrum1
+
+logg:4.3 z:1.2 teff:18200 (wmin, wmax): (4280.0, 4420.0)
+
     
     # we can of course plot_it
     spectrum1.plot(savefig=True, figname='spectrum1.png')
+
+![](https://github.com/chrysante87/pyterpol/blob/master/pyterpol_examples/SyntheticGrid/spectrum1.png)
     
     # it is class SyntheticSpectrum, so it has all its
     # features, if we want the synthetic spectrum to adopt the
     # new spectrum we say that with keyword 'keep'
     spectrum1.get_spectrum(vrot=30., rv=-200., lr=0.3, wmin=4300, wmax=4400, keep=True)
     spectrum1.plot(savefig=True, figname='spectrum1_adjusted.png')
+
+![](https://github.com/chrysante87/pyterpol/blob/master/pyterpol_examples/SyntheticGrid/spectrum1_adjusted.png)
     
     # A great feature of the class is that it remembers all
     # loaded spectra until the program ends. This means that
@@ -71,3 +106,5 @@
     spectrum1.plot(ax=ax)
     spectrum2.plot(ax=ax)
     plt.savefig('comparison.png')
+
+![](https://github.com/chrysante87/pyterpol/blob/master/pyterpol_examples/SyntheticGrid/comparison.png)
