@@ -34,4 +34,5 @@ Your synthetic spectra can come from two different grids, where the measure of a
 2. Copy your spectra and interpolate them to 0.01 Angstrom step in the wavelength. This step is not mandatory, but the spectra will be otherwise interpolated to this step.
 3. Create list of the synthetic spectra and their parameters. Remember each spectrum must have the same number and order of parameters.
 4. Go to synthetic/defaults.py and create a record in the dictionary according to the description in the preceding paragraphs.  
+
 That is it. Your grid should be available, when you construct the class SyntheticGrid(mode='name_of_my_mode').
