@@ -2,8 +2,7 @@
 [Installation](Installation)  
 [Interpolation](Interpolation)  
 * [Method](Method_interpolation)
-* [Usage](Implementation_interpolation)
-* [Custom grid](Custom_grid)  
+* [Usage](Implementation_interpolation)  
 
 [Observations](Observations)  
 * [Supported format](Operation_modes)  
