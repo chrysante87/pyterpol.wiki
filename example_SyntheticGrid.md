@@ -20,7 +20,6 @@ sg = pyterpol.SyntheticGrid()
 print sg.list_modes()
 ```
 
-<font size=-1>
 ```
 List of registered modes and their properties follows:
 ====================================================================================================
@@ -50,7 +49,7 @@ columns: ['FILENAME', 'TEFF', 'LOGG', 'Z']
 families: ['AMBRE']
 ====================================================================================================
 ```
-</font>
+
 ```python
 # Now we know the modes, so we can either create the grid again
 sg = pyterpol.SyntheticGrid(mode='bstar')
@@ -73,10 +72,19 @@ spectrum1 = sg.get_synthetic_spectrum(pars, [4300, 4400])
 # we can view properties of the synthetic spectrum
 print spectrum1
 ```
+
+```
+logg:4.3 z:1.2 teff:18200 (wmin, wmax): (4280.0, 4420.0)
+
+```
+
 ```python
 # we can of course plot_it
 spectrum1.plot(savefig=True, figname='spectrum1.png')
 ```
+
+![](https://github.com/chrysante87/pyterpol/blob/master/pyterpol_examples/SyntheticGrid/spectrum1.png)
+
 ```python
 # it is class SyntheticSpectrum, so it has all its
 # features, if we want the synthetic spectrum to adopt the
@@ -84,6 +92,9 @@ spectrum1.plot(savefig=True, figname='spectrum1.png')
 spectrum1.get_spectrum(vrot=30., rv=-200., lr=0.3, wmin=4300, wmax=4400, keep=True)
 spectrum1.plot(savefig=True, figname='spectrum1_adjusted.png')
 ```
+
+![](https://github.com/chrysante87/pyterpol/blob/master/pyterpol_examples/SyntheticGrid/spectrum1_adjusted.png)
+
 ```python
 # A great feature of the class is that it remembers all
 # loaded spectra until the program ends. This means that
@@ -109,6 +120,8 @@ spectrum1.plot(ax=ax)
 spectrum2.plot(ax=ax)
 plt.savefig('comparison.png')
 ```
+
+![](https://github.com/chrysante87/pyterpol/blob/master/pyterpol_examples/SyntheticGrid/comparison.png)
 
 
 
