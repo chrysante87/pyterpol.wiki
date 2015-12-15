@@ -9,6 +9,7 @@
       + [SyntheticSpectrum](example_SyntheticSpectrum)
       + [SyntheticGrid](example_SyntheticGrid)  
   
-[Interface](Interface_main)  
+[Interface](Interface_main)
+* [Method](Method_interpolation)
+* [Usage](Implementation_interpolation)
   
-[Fitting](Fitting)
