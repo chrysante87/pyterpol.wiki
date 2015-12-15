@@ -30,7 +30,7 @@ As was said in the previous paragraph. The order of the parameters is not arbitr
 Your synthetic spectra can come from two different grids, where the measure of approximations was different. If your grids if your grids overlap in a set of parameters you naturally want to use the better grid. For this purpose there are families. Once your grid is set, you can say, which spectra family is better by 
 calling the method set_grid_order(l), where l is the list of the families in your grid listed according to their quality, the best one is the first.  
 
-## How to setup my own grid?  
+## How to setup a new grid? 
 1. Create a directory within the folder grids.  
 2. Copy your spectra and interpolate them to 0.01 Angstrom step in the wavelength. This step is not mandatory, but the spectra will be otherwise interpolated to this step.
 3. Create list of the synthetic spectra and their parameters. Remember each spectrum must have the same number and order of parameters.
