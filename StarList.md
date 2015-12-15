@@ -12,12 +12,17 @@ Each physical parameter is wrapped within class Parameter, because for fitting t
 * **group** group of parameters, they are explained further
 * **type_def** type of the parameter
 
-# Introducing group
+## Introducing groups
 Imagine that you want to fit several spectra. It is very likely that parameters such as effective temperature do not very much in time, but especially radial velocity is going to vary especially if you are working with binaries. How to deal with such problem?
 * You can fit each spectrum separately, but then you are not making advantage of the fact that some parameters do not vary from spectrum to spectrum.
 * You can clone say radial velocity - to have one for each spectrum, while keeping the remaining parameters (logg, vrot...) the same for the set of observed spectra.
 
-And that's what the groups are for. They say, which parameters are fitted on which region and spectrum.
+And that's what the groups are for. They say, which parameters are fitted on which region and spectrum. Although user could set groups by himself. Although StarList maintains components and their parameters, it does not have influence on the choice of groups.
 
 ## Setting up a StarList
+It is very fast:
+1. Create an empty StarList
+2. Attach components.
+
+See example showing it.
 
