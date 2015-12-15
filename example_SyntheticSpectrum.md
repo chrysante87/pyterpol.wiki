@@ -21,13 +21,17 @@
     
     # which you can then easily review
     print ss
-    
+
+filename:grid.dat loaded:True idiotic_parameter:pes logg:4.5 teff:18000 (wmin, wmax): (6505.0, 6624.94) 
+   
     # or change
     ss['teff'] = 12000
     
     # and review the changes
     print ss
     
+filename:grid.dat loaded:True idiotic_parameter:pes logg:4.5 teff:12000 (wmin, wmax): (6505.0, 6624.94)
+
     # Or we can directly view the spectrum
     ss.plot(savefig=True, figname='original.png')
     
