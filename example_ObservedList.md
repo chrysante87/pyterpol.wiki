@@ -27,7 +27,7 @@ obs2 = pyterpol.ObservedSpectrum(filename='o2.asc', component='primary', korel=T
 obs2.plot(figname='observed2.png', savefig=True)
 ```
 
-https://github.com/chrysante87/pyterpol/blob/master/pyterpol_examples/ObservedList/observed2.png
+![https://github.com/chrysante87/pyterpol/blob/master/pyterpol_examples/ObservedList/observed2.png]()
 
 ```
 # Now attach the sspectra to the ObservedList one by one
