@@ -4,8 +4,8 @@ Setting up regions is again a task, which is not done automatically, but has to 
 ## Region properties
 Each region is defined by following properties:
 * **name** optional parameter, name of the region. Although it is not as important to name your region as it is for components, it is better.
-* **wmin** minimal wavelength
-* **wmax** maximal wavelength
+* **wmin** minimal wavelength in Angstrom
+* **wmax** maximal wavelength in Angstrom
 * **groups** groups is a Python dictionary saying which group will be fitted on this region for each parameter.
 
 In general it is completely sufficient to set up the minimal and maximal wavelength. 
