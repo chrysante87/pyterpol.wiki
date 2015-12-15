@@ -25,4 +25,4 @@ It is very fast:
 * Attach components.  
 See example [here](StarList_example).  
 
-*Mild warning:** StarList has several methods, which allow change of the class attributes. If you want the pyterpol to function correctly you should use only methods of the Interface class.
+**Mild warning:** StarList has several methods, which allow change of the class attributes. If you want the pyterpol to function correctly you should use only methods of the Interface class.
