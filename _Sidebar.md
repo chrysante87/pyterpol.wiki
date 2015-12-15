@@ -5,7 +5,7 @@
 * [Usage](Implementation_interpolation)
 * [Examples]()
       + [SyntheticSpectrum](example_SyntheticSpectrum)
-
+      + [SyntheticGrid](example_SyntheticGrid)
 
 [Observations](Observations)  
 * [Supported format](Operation_modes)  
