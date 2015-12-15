@@ -21,8 +21,8 @@ And that's what the groups are for. They say, which parameters are fitted on whi
 
 ## Setting up a StarList
 It is very fast:
-1. Create an empty StarList
-2. Attach components.
+1. Create an empty StarList.  
+2. Attach components.  
 
-See example showing it.
+See [example](StarList_example).
 
