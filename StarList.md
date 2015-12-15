@@ -17,5 +17,7 @@ Imagine that you want to fit several spectra. It is very likely that parameters 
 * You can fit each spectrum separately, but then you are not making advantage of the fact that some parameters do not vary from spectrum to spectrum.
 * You can clone say radial velocity - to have one for each spectrum, while keeping the remaining parameters (logg, vrot...) the same for the set of observed spectra.
 
+And that's what the groups are for. They say, which parameters are fitted on which region and spectrum.
+
 ## Setting up a StarList
 
