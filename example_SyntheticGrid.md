@@ -20,7 +20,7 @@ sg = pyterpol.SyntheticGrid()
 print sg.list_modes()
 ```
 
-<font size=1>
+<font size=-1>
 ```
 List of registered modes and their properties follows:
 ====================================================================================================
