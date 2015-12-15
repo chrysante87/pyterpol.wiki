@@ -27,7 +27,8 @@ As was said in the previous paragraph. The order of the parameters is not arbitr
 * families = for each directory a string defining to which family does the spectra in the directory belong.
 
 ## What is family?  
-Your synthetic spectra can come from two different grids, where the measure of approximations was different. If your grids if your grids overlap in a set of parameters you naturally want to use the better grid. For this purpose there are families, because you can give different weights to different families. 
+Your synthetic spectra can come from two different grids, where the measure of approximations was different. If your grids if your grids overlap in a set of parameters you naturally want to use the better grid. For this purpose there are families. Once your grid is set, you can say, which spectra family is better by 
+calling the method set_grid_order(l), where l is the list of the families in your grid listed according to their quality, the best one is the first.  
 
 ## How to setup my own grid?  
 1. Create a directory within the folder grids.  
