@@ -1,6 +1,6 @@
 [Home](Home)
-[Installation](Installation)
-[Interpolation](Interpolation)
+[Installation](Installation)  
+[Interpolation](Interpolation)  
 * [Method](Method_interpolation)
 * [Usage](Implementation_interpolation)
 * [Examples]()
