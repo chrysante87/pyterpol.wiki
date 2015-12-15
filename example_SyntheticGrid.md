@@ -17,7 +17,7 @@
     
     # The method list_modes returns string, so it has to be printed
     print sg.list_modes()
-```
+<pre>
 List of registered modes and their properties follows:
 ====================================================================================================
 mode: DEFAULT:
@@ -45,7 +45,7 @@ directories: ['AMBRE_Z_1.0']
 columns: ['FILENAME', 'TEFF', 'LOGG', 'Z']
 families: ['AMBRE']
 ====================================================================================================
-```
+</pre>
     # Now we know the modes, so we can either create the grid again
     sg = pyterpol.SyntheticGrid(mode='bstar')
     
