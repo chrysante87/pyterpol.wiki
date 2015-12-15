@@ -1,6 +1,14 @@
 # Fitting environment
 Pyterpol comes with several fitting engines attached. They are all third-party software, which also means that the engines are time-tested. Interface to all fitting engines and the procedure itself is the **class Fitter**.
 
+# The class Fitter
+This class setups the chosen fitting environment. This means passing the initial set of parameters, passing parameters, which control the the fitting environment (e.g. tolerance for the change of the chi^2 or number of iteration). The class also runs the fitting and maintains a list of all iterations (and writes those into user-specified file). At the end the class saves the resultant set of parameters.
+
+# Setting up the fitter
+User only has to choose a fitter using function choose_fitter and that is it. Note however that one should use only the method in the Interface, which is superior to the one in class Fitter.
+
+An example of setting up the fitter and its usage is [here](example_Fitter).
+
 ## Registered fitting engines
 Here is the list of all registered fitting environments:
 * [Nelder-Mead Simplex from library SciPy](http://docs.scipy.org/doc/scipy/reference/generated/scipy.optimize.fmin.html#scipy.optimize.fmin), local minimizer, does not use bounds.
