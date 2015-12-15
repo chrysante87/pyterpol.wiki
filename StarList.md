@@ -21,8 +21,8 @@ And that's what the groups are for. They say, which parameters are fitted on whi
 
 ## Setting up a StarList
 It is very fast:  
-1. Create an empty StarList.  
-2. Attach components.  
-See [example](StarList_example).  
+* Create an empty StarList.  
+* Attach components.  
+See example [here](StarList_example).  
 
 *Mild warning:** StarList has several methods, which allow change of the class attributes. If you want the pyterpol to function correctly you should use only methods of the Interface class.
