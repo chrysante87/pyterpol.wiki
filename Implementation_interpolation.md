@@ -8,7 +8,7 @@ This class wraps every synthetic spectrum. It main purpose is to carry spectrum 
 * Interpolating itself to any wavelength sampling.
 The class is also able to plot underlying spectrum.
 
-All these features are presented in [following example](https://github.com/chrysante87/pyterpol/blob/master/pyterpol_examples/SyntheticSpectrum/example.py).
+All these features are presented in [following example](example_SyntheticSpectrum).
 
 # Class SyntheticGrid
 This class wraps all synthetic spectra in a grid, maintains their list and interpolates in them. Each spectrum within the grid is represented by:  
