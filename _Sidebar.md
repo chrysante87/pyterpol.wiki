@@ -8,6 +8,6 @@
     + [SyntheticGrid](example_SyntheticGrid)      
 
 [Interface](Interface_main)
-* [Method](Method_interpolation)
+* [The model](StarList)
 * [Usage](Implementation_interpolation)
   
