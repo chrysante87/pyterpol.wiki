@@ -13,4 +13,6 @@
 * [Observations](ObservationList)
 * [Fitting environment](Fitter)
 * [Interface](Interface_description)
+* [Examples]()
+    + [StarList](example_StarList)
   
