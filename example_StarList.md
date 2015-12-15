@@ -19,6 +19,14 @@ print sl
 ```
 
 ```
+Component: component0
+name: rv value: 0.0 vmin: -1000.0 vmax: 1000.0 fitted: False group: 0 _typedef: <type 'float'> 
+name: teff value: 10000.0 vmin: 6000.0 vmax: 50000.0 fitted: False group: 0 _typedef: <type 'float'> 
+name: vrot value: 0.0 vmin: 0.0 vmax: 500.0 fitted: False group: 0 _typedef: <type 'float'> 
+name: logg value: 3.5 vmin: 0.0 vmax: 5.0 fitted: False group: 0 _typedef: <type 'float'> 
+name: lr value: 1.0 vmin: 0.0 vmax: 1.0 fitted: False group: 0 _typedef: <type 'float'> 
+name: z value: 1.0 vmin: 0.0 vmax: 2.0 fitted: False group: 0 _typedef: <type 'float'> 
+
 ```
 
 ```python
@@ -31,6 +39,20 @@ print sl
 ```
 
 ```
+Component: component0
+name: rv value: 0.0 vmin: -1000.0 vmax: 1000.0 fitted: False group: 0 _typedef: <type 'float'> 
+name: teff value: 10000.0 vmin: 6000.0 vmax: 50000.0 fitted: False group: 0 _typedef: <type 'float'> 
+name: vrot value: 0.0 vmin: 0.0 vmax: 500.0 fitted: False group: 0 _typedef: <type 'float'> 
+name: logg value: 3.5 vmin: 0.0 vmax: 5.0 fitted: False group: 0 _typedef: <type 'float'> 
+name: lr value: 1.0 vmin: 0.0 vmax: 1.0 fitted: False group: 0 _typedef: <type 'float'> 
+name: z value: 1.0 vmin: 0.0 vmax: 2.0 fitted: False group: 0 _typedef: <type 'float'> 
+Component: secondary
+name: rv value: 0.0 vmin: -1000.0 vmax: 1000.0 fitted: False group: 0 _typedef: <type 'float'> 
+name: teff value: 10000.0 vmin: 6000.0 vmax: 50000.0 fitted: False group: 0 _typedef: <type 'float'> 
+name: vrot value: 0.0 vmin: 0.0 vmax: 500.0 fitted: False group: 0 _typedef: <type 'float'> 
+name: logg value: 3.5 vmin: 0.0 vmax: 5.0 fitted: False group: 0 _typedef: <type 'float'> 
+name: lr value: 1.0 vmin: 0.0 vmax: 1.0 fitted: False group: 0 _typedef: <type 'float'> 
+name: z value: 1.0 vmin: 0.0 vmax: 2.0 fitted: False group: 0 _typedef: <type 'float'> 
 ```
 
 ```python
@@ -42,6 +64,27 @@ print sl
 ```
 
 ```
+Component: component0
+name: rv value: 0.0 vmin: -1000.0 vmax: 1000.0 fitted: False group: 0 _typedef: <type 'float'> 
+name: teff value: 10000.0 vmin: 6000.0 vmax: 50000.0 fitted: False group: 0 _typedef: <type 'float'> 
+name: vrot value: 0.0 vmin: 0.0 vmax: 500.0 fitted: False group: 0 _typedef: <type 'float'> 
+name: logg value: 3.5 vmin: 0.0 vmax: 5.0 fitted: False group: 0 _typedef: <type 'float'> 
+name: lr value: 1.0 vmin: 0.0 vmax: 1.0 fitted: False group: 0 _typedef: <type 'float'> 
+name: z value: 1.0 vmin: 0.0 vmax: 2.0 fitted: False group: 0 _typedef: <type 'float'> 
+Component: tertiary
+name: rv value: -20.0 vmin: -1000.0 vmax: 1000.0 fitted: False group: 0 _typedef: <type 'float'> 
+name: teff value: 15000.0 vmin: 6000.0 vmax: 50000.0 fitted: False group: 0 _typedef: <type 'float'> 
+name: vrot value: 10.0 vmin: 0.0 vmax: 500.0 fitted: False group: 0 _typedef: <type 'float'> 
+name: logg value: 4.0 vmin: 0.0 vmax: 5.0 fitted: False group: 0 _typedef: <type 'float'> 
+name: lr value: 0.1 vmin: 0.0 vmax: 1.0 fitted: False group: 0 _typedef: <type 'float'> 
+name: z value: 1.6 vmin: 0.0 vmax: 2.0 fitted: False group: 0 _typedef: <type 'float'> 
+Component: secondary
+name: rv value: 0.0 vmin: -1000.0 vmax: 1000.0 fitted: False group: 0 _typedef: <type 'float'> 
+name: teff value: 10000.0 vmin: 6000.0 vmax: 50000.0 fitted: False group: 0 _typedef: <type 'float'> 
+name: vrot value: 0.0 vmin: 0.0 vmax: 500.0 fitted: False group: 0 _typedef: <type 'float'> 
+name: logg value: 3.5 vmin: 0.0 vmax: 5.0 fitted: False group: 0 _typedef: <type 'float'> 
+name: lr value: 1.0 vmin: 0.0 vmax: 1.0 fitted: False group: 0 _typedef: <type 'float'> 
+name: z value: 1.0 vmin: 0.0 vmax: 2.0 fitted: False group: 0 _typedef: <type 'float'> 
 ```
 
 ```python
@@ -69,6 +112,32 @@ print sl
 ```
 
 ```
+Component: quaternary
+name: rv value: -20.0 vmin: -1000.0 vmax: 1000.0 fitted: False group: 0 _typedef: <type 'float'> 
+name: lr value: 0.1 vmin: 0.0 vmax: 1.0 fitted: False group: 0 _typedef: <type 'float'> 
+name: vrot value: 10.0 vmin: 0.0 vmax: 500.0 fitted: False group: 0 _typedef: <type 'float'> 
+Component: component0
+name: rv value: 0.0 vmin: -1000.0 vmax: 1000.0 fitted: False group: 0 _typedef: <type 'float'> 
+name: teff value: 10000.0 vmin: 6000.0 vmax: 50000.0 fitted: False group: 0 _typedef: <type 'float'> 
+name: vrot value: 0.0 vmin: 0.0 vmax: 500.0 fitted: False group: 0 _typedef: <type 'float'> 
+name: logg value: 3.5 vmin: 0.0 vmax: 5.0 fitted: False group: 0 _typedef: <type 'float'> 
+name: lr value: 1.0 vmin: 0.0 vmax: 1.0 fitted: False group: 0 _typedef: <type 'float'> 
+name: z value: 1.0 vmin: 0.0 vmax: 2.0 fitted: False group: 0 _typedef: <type 'float'> 
+Component: tertiary
+name: rv value: -20.0 vmin: -1000.0 vmax: 1000.0 fitted: False group: 0 _typedef: <type 'float'> 
+name: teff value: 15000.0 vmin: 6000.0 vmax: 50000.0 fitted: False group: 0 _typedef: <type 'float'> 
+name: vrot value: 10.0 vmin: 0.0 vmax: 500.0 fitted: False group: 0 _typedef: <type 'float'> 
+name: logg value: 4.0 vmin: 0.0 vmax: 5.0 fitted: False group: 0 _typedef: <type 'float'> 
+name: lr value: 0.1 vmin: 0.0 vmax: 1.0 fitted: False group: 0 _typedef: <type 'float'> 
+name: z value: 1.6 vmin: 0.0 vmax: 2.0 fitted: False group: 0 _typedef: <type 'float'> 
+Component: secondary
+name: rv value: 0.0 vmin: -1000.0 vmax: 1000.0 fitted: False group: 0 _typedef: <type 'float'> 
+name: teff value: 10000.0 vmin: 6000.0 vmax: 50000.0 fitted: False group: 0 _typedef: <type 'float'> 
+name: vrot value: 0.0 vmin: 0.0 vmax: 500.0 fitted: False group: 0 _typedef: <type 'float'> 
+name: logg value: 3.5 vmin: 0.0 vmax: 5.0 fitted: False group: 0 _typedef: <type 'float'> 
+name: lr value: 1.0 vmin: 0.0 vmax: 1.0 fitted: False group: 0 _typedef: <type 'float'> 
+name: z value: 1.0 vmin: 0.0 vmax: 2.0 fitted: False group: 0 _typedef: <type 'float'> 
+name: Stupid_parameter value: 6 vmin: None vmax: None fitted: False group: None _typedef: None 
 ```
 
 ```python
@@ -77,6 +146,7 @@ print sl.get_physical_parameters()
 ```
 
 ```
+['Stupid_parameter' 'logg' 'lr' 'rv' 'teff' 'vrot' 'z']
 ```
 
 ```python
