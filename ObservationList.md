@@ -25,9 +25,16 @@ The groups are actually set by the class Interface, but it is based on the obser
 
 This behavior can be easily overridden by setting the groups manually. Once a radial velocity group (or any other parameter) is set for a spectrum, there will be only one parameter fitted on the spectrum.
 
-## class ObservedList
+## Class ObservedList
 This class maintains a list of observed spectra.
 
+# Setting up the observed spectra
+The algorithm is simple:
+
+1. create an empty ObservedList 
+2. attach observations 
+
+An example how to set the ObservedList is [here](example_ObservedList).
 
 
 
