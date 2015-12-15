@@ -1,4 +1,3 @@
-`
     """
     This is a tutorial script how to handle the class Synthetic Spectrum.
     """
@@ -36,4 +35,3 @@
     nss = pyterpol.SyntheticSpectrum(wave=newwave, intens=newintens)
     nss.plot(savefig=True, figname='adjusted.png')
     plt.show()
-`
