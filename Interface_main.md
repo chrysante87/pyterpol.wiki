@@ -7,6 +7,7 @@ Interface is a set of classes wrapped within a class, which should the user use 
 * [RegionList](RegionList) - this class wraps all fitted regions.
 * [ObservedList](ObservedList) - this class wraps the set of observations.
 * [Fitter](Fitter) - this class wraps the fitting environment.
+* [SyntheticGrid](Interpolation_implementation) - this class wraps the grid of synthetic spectra.
 
 Although each of these constituents has several methods to change its content (aka. the attribute). Once they are wrapped with the Interface class, they should be only changes using methods of the Interface. Interface is responsible for the communication between these modules, for creation of comparisons, passing of correct parameters to the fitter, computation of chi-square. It is also equipped with several plotting functions, which allow the user to check individual comparisons, fitting.
 
