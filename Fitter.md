@@ -1,5 +1,13 @@
 # Fitting environment
-Pyterpol comes with several fitting engines attached. They are all third-party software, which also means that the engines are time-tested. 
+Pyterpol comes with several fitting engines attached. They are all third-party software, which also means that the engines are time-tested. Interface to all fitting engines and the procedure itself is the **class Fitter**.
+
+## Registered fitting engines
+Here is the list of all registered fitting environments:
+* [Nelder-Mead Simplex from library SciPy](http://docs.scipy.org/doc/scipy/reference/generated/scipy.optimize.fmin.html#scipy.optimize.fmin), local minimizer, does not use bounds.
+* [Nelder-Mead Simplex from library NLOPT](http://ab-initio.mit.edu/wiki/index.php/NLopt_Algorithms#Nelder-Mead_Simplex), local minimization, uses bounds.
+* [Sbplx from library NLOPT](http://ab-initio.mit.edu/wiki/index.php/NLopt_Algorithms#Nelder-Mead_Simplex), local/global minimizer, uses bounds.
+
+Any minimizer that does not use bounds should not be used with Pyterpol. **Use minimizers, that use bounds. If pyterpol runs out of the grid during the fitting, it will end with an error.**
 
 # Adding a new environment
 A new fitting engine can be added 'temporarily' or permanently.
