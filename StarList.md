@@ -20,7 +20,7 @@ Imagine that you want to fit several spectra. It is very likely that parameters 
 And that's what the groups are for. They say, which parameters are fitted on which region and spectrum. Although user could set groups by himself. Although StarList maintains components and their parameters, it does not have influence on the choice of groups.
 
 ## Setting up a StarList
-It is very fast:
+It is very fast:  
 1. Create an empty StarList.  
 2. Attach components.  
 
