@@ -6,12 +6,8 @@
 * [Examples]()
       + [SyntheticSpectrum](example_SyntheticSpectrum)
       + [SyntheticGrid](example_SyntheticGrid)
-
-[Observations](Observations)  
-* [Supported format](Operation_modes)  
-* [Examples](Examples_observations) 
  
-[Frontend](How_to_handle_library)
+[Frontend](Frontend_main)
 
 [Fitting](Fitting)  
 * [Methods](Fitting_methods)  
