@@ -2,7 +2,7 @@
 
 [Installation](Installation)  
 
-[Interpolation](Interpolation)~
+[Interpolation](Interpolation)
 * [Method](Method_interpolation)
 * [Usage](Implementation_interpolation)
 * [Examples]()
