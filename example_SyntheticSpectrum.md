@@ -34,6 +34,8 @@ filename:grid.dat loaded:True idiotic_parameter:pes logg:4.5 teff:12000 (wmin, w
 
     # Or we can directly view the spectrum
     ss.plot(savefig=True, figname='original.png')
+
+![](https://github.com/chrysante87/pyterpol/blob/master/pyterpol_examples/SyntheticSpectrum/original.png)
     
     # the spectrum can be rotated
     newwave, newintens = ss.get_spectrum(vrot=50)
