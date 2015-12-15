@@ -55,4 +55,5 @@ filename:grid.dat loaded:True idiotic_parameter:pes logg:4.5 teff:12000 (wmin, w
     # lets wrap this into SyntheticSpectrum and plot it
     nss = pyterpol.SyntheticSpectrum(wave=newwave, intens=newintens)
     nss.plot(savefig=True, figname='adjusted.png')
-    plt.show()
+
+![](https://github.com/chrysante87/pyterpol/blob/master/pyterpol_examples/SyntheticSpectrum/adjusted.png)
