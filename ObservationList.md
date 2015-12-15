@@ -29,7 +29,7 @@ This behavior can be easily overridden by setting the groups manually. Once a ra
 This class maintains a list of observed spectra.
 
 # Setting up the observed spectra
-The algorithm is simple:
+The algorithm is following:
 
 1. create an empty ObservedList 
 2. attach observations 
