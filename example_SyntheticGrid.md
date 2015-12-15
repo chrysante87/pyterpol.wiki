@@ -1,4 +1,4 @@
-> > > >     """
+    """
     This script serves a demonstration of the class SyntheticGrid.
     """
     # import the library
