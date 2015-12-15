@@ -21,7 +21,8 @@ This class wraps the observed spectra and their properties, which are passed whe
 ## Default settings of groups
 The groups are actually set by the class Interface, but it is based on the observed data The groups are assigned in the following fashion by default:
 * All parameters (except radial velocity) are assigned group equal to zero. It is logical because these parameters do not tend to vary from spectrum to spectrum.
-* Each spectrum and each region is given different radial-velocity group. This means that if our observed spectrum covers more fitted regions, a separate radial velocity will be derived for each region. Detected radial velocity may vary due to imperfections of our model or due to instrumental effects (imperfect spectra calibration). So it makes sense to do it this way.
+* Each spectrum and each region is given different radial-velocity group. This means that if our observed spectrum covers more fitted regions, a separate radial velocity will be derived for each region. Detected radial velocity may vary due to imperfections of our model or due to instrumental effects (imperfect spectra calibration). Therefore being able to derive more RVs for one spectrum is an advantage. 
 
+This behavior can be easily overridden by setting the groups manually. Once a radial velocity group (or any other parameter) is set for a spectrum, there will be only one parameter fitted on the spectrum.
 
 
