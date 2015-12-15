@@ -3,7 +3,7 @@ Pyterpol comes with several fitting engines attached. They are all third-party s
 
 # Adding a new environment
 A new fitting engine can be added 'temporarily' or permanently.
-* Temporary solution means using the compute_chi2 function as an input to arbitrary minimization algorithm.
+* Temporary solution means using the compute_chi2 method of the class Interface as an input to an arbitrary minimization algorithm.
 * Permanent solution is more tricky.
     + User has to add the minimization engine to the dictionary 'fitters' in interface/fitter.py. This means setting several variables: 
         - **par0type** - says what kind of information is used to start the fitter, typically it is either value, or limit.
