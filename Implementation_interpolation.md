@@ -30,3 +30,8 @@ As was said in the previous paragraph. The order of the parameters is not arbitr
 Your synthetic spectra can come from two different grids, where the measure of approximations was different. If your grids if your grids overlap in a set of parameters you naturally want to use the better grid. For this purpose there are families, because you can give different weights to different families. 
 
 ## How to setup my own grid?  
+1. Create a directory within the folder grids.  
+2. Copy your spectra and interpolate them to 0.01 Angstrom step in the wavelength. This step is not mandatory, but the spectra will be otherwise interpolated to this step.
+3. Create list of the synthetic spectra and their parameters. Remember each spectrum must have the same number and order of parameters.
+4. Go to synthetic/defaults.py and create a record in the dictionary according to the description in the preceding paragraphs.  
+That is it. Your grid should be available, when you construct the class SyntheticGrid(mode='name_of_my_mode').
