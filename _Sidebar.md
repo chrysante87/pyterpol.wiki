@@ -10,7 +10,7 @@
 [Interface](Interface_main)
 * [Model](StarList)
 * [Regions](RegionList)
-* [Observations](ObservationList)
+* [Observations](ObservedList)
 * [Fitting environment](Fitter)
 * [Interface](Interface_description)
 * [Examples]()
