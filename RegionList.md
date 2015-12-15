@@ -25,7 +25,7 @@ Only few steps are needed:
 
 And that is it. [Here](example_RegionList) is an example showing how one should proceed.
 
-**Mild warning:** StarList has several methods, which allow change of the class attributes. If you want the pyterpol to function correctly you should use only methods of the Interface class.
+**Mild warning:** RegionList has several methods, which allow change of the class attributes. If you want the pyterpol to function correctly you should use only methods of the Interface class.
 
 
 
