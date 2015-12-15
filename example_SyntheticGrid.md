@@ -17,7 +17,7 @@
     
     # The method list_modes returns string, so it has to be printed
     print sg.list_modes()
-
+`
 List of registered modes and their properties follows:
 ====================================================================================================
 mode: DEFAULT:
@@ -45,7 +45,7 @@ directories: ['AMBRE_Z_1.0']
 columns: ['FILENAME', 'TEFF', 'LOGG', 'Z']
 families: ['AMBRE']
 ====================================================================================================
-    
+`    
     # Now we know the modes, so we can either create the grid again
     sg = pyterpol.SyntheticGrid(mode='bstar')
     
@@ -67,7 +67,7 @@ families: ['AMBRE']
     # we can view properties of the synthetic spectrum
     print spectrum1
 
-logg:4.3 z:1.2 teff:18200 (wmin, wmax): (4280.0, 4420.0)
+    logg:4.3 z:1.2 teff:18200 (wmin, wmax): (4280.0, 4420.0)
 
     
     # we can of course plot_it
