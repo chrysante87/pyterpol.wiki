@@ -2,7 +2,10 @@
 [Installation](Installation)  
 [Interpolation](Interpolation)  
 * [Method](Method_interpolation)
-* [Usage](Implementation_interpolation)  
+* [Usage](Implementation_interpolation)
+* [Examples]()
+* * [SyntheticSpectrum](example_SyntheticSpectrum)
+
 
 [Observations](Observations)  
 * [Supported format](Operation_modes)  
