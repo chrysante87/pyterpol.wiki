@@ -9,6 +9,6 @@
       + [SyntheticSpectrum](example_SyntheticSpectrum)
       + [SyntheticGrid](example_SyntheticGrid)  
   
-[Frontend](Frontend_main)  
+[Frontend](Interface_main)  
   
 [Fitting](Fitting)
