@@ -34,6 +34,11 @@ calling the method set_grid_order(l), where l is the list of the families in you
 1. Create a directory within the folder grids.  
 2. Copy your spectra and interpolate them to 0.01 Angstrom step in the wavelength. This step is not mandatory, but the spectra will be otherwise interpolated to this step.
 3. Create list of the synthetic spectra and their parameters. Remember each spectrum must have the same number and order of parameters.
-4. Go to synthetic/defaults.py and create a record in the dictionary according to the description in the preceding paragraphs.  
+4. Go to synthetic/defaults.py and create a record in the dictionary according to the description in the preceding paragraphs. That is it. Your grid should be available, when you construct the class SyntheticGrid(mode='name_of_my_mode').
 
-That is it. Your grid should be available, when you construct the class SyntheticGrid(mode='name_of_my_mode').
+## Controlling the interpolation
+The interpolated spectra are obtained through method 'get_synthetic_spectrum' of the SyntheticGrid class. The size of the spectra can be controlled with three different keywords:
+* order says how many spectra will be used for interpolation in each parameter. By default it is set to 2, meaning that linear interpolation will be used. Since loading the spectra is the most time-demanding part of the execution, lowering this number will increase the speed, but at the cost of precision. My experience is that the precision does not improve for orders > 4.
+* step is the wavelength difference between two points of spectra. By default it is set to 0.01. Lowering the step will speed up the interpolation part, but you spectra will have lower resolution.
+
+Short tutorial on how to work with the SyntheticGrid class are [here](example_SyntheticGrid).
