@@ -18,9 +18,9 @@
     # The method list_modes returns string, so it has to be printed
     print sg.list_modes()
 
-    List of registered modes and their properties follows:
+a>List of registered modes and their properties follows:
 ====================================================================================================
->mode: DEFAULT:    
+mode: DEFAULT:    
 directories: ['OSTAR_Z_0.5', 'OSTAR_Z_1.0', 'OSTAR_Z_2.0', 'BSTAR_Z_0.5', 'BSTAR_Z_1.0', 'BSTAR_Z_2.0',         'POLLUX_Z_1.0', 'AMBRE_Z_1.0'] 
     columns: ['FILENAME', 'TEFF', 'LOGG', 'Z']
     families: ['OSTAR', 'OSTAR', 'OSTAR', 'BSTAR', 'BSTAR', 'BSTAR', 'POLLUX', 'AMBRE']
