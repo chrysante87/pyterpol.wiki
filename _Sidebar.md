@@ -17,4 +17,5 @@
     + [StarList](example_StarList)
     + [RegionList](example_RegionList)
     + [ObservedList](example_ObservedList)
+    + [Fitter](example_Fitter)
   
