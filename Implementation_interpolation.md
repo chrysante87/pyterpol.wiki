@@ -21,10 +21,10 @@ Each grid should be stored in its own directory in the folder grids. Within this
 
 ## Where are grids registered. 
 As was said in the previous paragraph. The order of the parameters is not arbitrary. It is defined within following file: synthetic/definitions.py. Here it is defined, where to look for the table with parameters and synthetic spectra (i.e 'gridlist'). The Python dictionary 'grid_files' then defines following:
-* identification =  The name of a group of synthetic spectra. This identification has to be pass as mode, when the synthetic grid is constructed.  
-* directories = For each identification a list of directories, which will be loaded together and which are present in folder grids.  
-* columns = for each identification, names of each column of parameters in the file 'gridlist'.
-* families = for each directory a string defining to which family does the spectra in the directory belong.
+* **identification** the name of a group of synthetic spectra. This identification has to be pass as mode, when the synthetic grid is constructed.  
+* **directories** for each identification a list of directories, which will be loaded together and which are present in folder grids.  
+* **columns** for each identification, names of each column of parameters in the file 'gridlist'.
+* **families** for each directory a string defining to which family does the spectra in the directory belong.
 
 ## What is family?  
 Your synthetic spectra can come from two different grids, where the measure of approximations was different. If your grids if your grids overlap in a set of parameters you naturally want to use the better grid. For this purpose there are families. Once your grid is set, you can say, which spectra family is better by 
@@ -38,7 +38,7 @@ calling the method set_grid_order(l), where l is the list of the families in you
 
 ## Controlling the interpolation
 The interpolated spectra are obtained through method 'get_synthetic_spectrum' of the SyntheticGrid class. The size of the spectra can be controlled with three different keywords:
-* order says how many spectra will be used for interpolation in each parameter. By default it is set to 2, meaning that linear interpolation will be used. Since loading the spectra is the most time-demanding part of the execution, lowering this number will increase the speed, but at the cost of precision. My experience is that the precision does not improve for orders > 4.
-* step is the wavelength difference between two points of spectra. By default it is set to 0.01. Lowering the step will speed up the interpolation part, but you spectra will have lower resolution.
+* **order** says how many spectra will be used for interpolation in each parameter. By default it is set to 2, meaning that linear interpolation will be used. Since loading the spectra is the most time-demanding part of the execution, lowering this number will increase the speed, but at the cost of precision. My experience is that the precision does not improve for orders > 4.
+* **step** is the wavelength difference between two points of spectra. By default it is set to 0.01. Lowering the step will speed up the interpolation part, but you spectra will have lower resolution.
 
 Short tutorial on how to work with the SyntheticGrid class are [here](example_SyntheticGrid).
