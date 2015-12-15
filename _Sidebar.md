@@ -1,8 +1,8 @@
-[Home](Home)  
+[Home](Home)
 
-[Installation](Installation)  
+[Installation](Installation)
 
-[Interpolation](Interpolation)  
+[Interpolation](Interpolation)
 * [Method](Method_interpolation)
 * [Usage](Implementation_interpolation)
 * [Examples]()
@@ -11,7 +11,7 @@
  
 [Frontend](Frontend_main)
 
-[Fitting](Fitting)  
+[Fitting](Fitting)
 * [Methods](Fitting_methods)  
 * [Output](Fitting_output)  
 * [Error estimation](Fitting_error_estimation)  
