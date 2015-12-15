@@ -8,6 +8,9 @@
     + [SyntheticGrid](example_SyntheticGrid)      
 
 [Interface](Interface_main)
-* [StarList](StarList)
-* [Usage](Implementation_interpolation)
+* [Model](StarList)
+* [Regions](RegionList)
+* [Observations](ObservationList)
+* [Fitting environment](Fitter)
+* [Interface](Interface_description)
   
