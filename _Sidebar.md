@@ -10,6 +10,3 @@
 [Frontend](Frontend_main)  
   
 [Fitting](Fitting)
-* [Methods](Fitting_methods)  
-* [Output](Fitting_output)  
-* [Error estimation](Fitting_error_estimation)  
