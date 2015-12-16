@@ -14,8 +14,8 @@
 * [Fitting environment](Fitter)
 * [Interface](Interface_description)
 * [Examples]()
-    + [StarList](example_StarList)
-    + [RegionList](example_RegionList)
-    + [ObservedList](example_ObservedList)
-    + [Fitter](example_Fitter)
+    + [Defining model](example_StarList)
+    + [Setting up regions](example_RegionList)
+    + [Attaching observations](example_ObservedList)
+    + [Chossing a fitting environment](example_Fitter)
   
