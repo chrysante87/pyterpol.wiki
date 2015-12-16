@@ -13,6 +13,7 @@
 * [Observations](ObservedList)
 * [Fitting environment](Fitter)
 * [Interface](Interface_description)
+    + [Construction]
 * [Examples]()
     + [Defining model](example_StarList)
     + [Setting up regions](example_RegionList)
