@@ -16,6 +16,7 @@ We have seen how pyterpol wraps the model, observation, wavelength regions and f
 * Create a SyntheticGrid for each spectral region. Having one grid with very long spectra is unfortunately more time and memory demanding.
 * Create a Synthetic spectrum for each region and component.
 * Create a list of eligible comparisons. An eligible comparison is correct match of region, components and groups.
+* Populate the comparisons with synthetic spectra.
 
-From this point pyterpol is ready to plot the comparisons or run the fitting. 
+From this point pyterpol is ready to plot the comparisons or run the fitting. An example showing how to setup Interface is shown [here](example_setup_Interface).
 
