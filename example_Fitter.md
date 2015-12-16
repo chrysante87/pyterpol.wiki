@@ -135,7 +135,7 @@ plt.legend()
 plt.savefig('result_de.png')
 ```
 
-![](https://github.com/chrysante87/pyterpol/blob/master/pyterpol_examples/Fitter/result_nm.png)
+![](https://github.com/chrysante87/pyterpol/blob/master/pyterpol_examples/Fitter/result_de.png)
 
 ```python
 # The simplex was faster, but converged only
