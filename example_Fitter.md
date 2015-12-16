@@ -72,7 +72,8 @@ plt.plot(x, [func([v]) for v in x], 'k-', label='func(x)')
 plt.plot(fitter.result, func(fitter.result), 'ro')
 plt.ylim(-100, 100)
 plt.savefig('result_nm.png')
-
+```
+```python
 # We see that the minimizer failed to find the global minimum
 # it is not very unusual if we have similar minima.
 # lets choose a more capable fitting environment
@@ -97,7 +98,9 @@ plt.plot(x, [func([v]) for v in x], 'k-', label='func(x)')
 plt.plot(fitter.result, func(fitter.result), 'ro')
 plt.ylim(-100, 100)
 plt.savefig('result_de.png')
+```
 
+```python
 # The simplex was faster, but converged only
 # locally where the differential evolution
 # converged correctly at the cost of ten times
