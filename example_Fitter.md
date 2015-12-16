@@ -35,6 +35,27 @@ print fitter.list_fitters()
 ```
 
 ```
+===================================================================================================
+Name: sp_diff_evol
+Optional parameters: ['popsize', 'tol', 'strategy', 'maxiter']
+Uses boundaries: False
+Description: Differential evolution algorithm.Implemetation: http://docs.scipy.org/doc/scipy-0.16.1/reference/generated/scipy.optimize.fmin.html#scipy.optimize.fmin.
+===================================================================================================
+Name: nlopt_sbplx
+Optional parameters: ['xtol', 'ftol', 'maxfun']
+Uses boundaries: True
+Description: Sbplx - a variation of the Tom Rowans Subplex. Implementation NLOPT: Steven G. Johnson, The NLopt nonlinear-optimization package, http://ab-initio.mit.edu/nlopt.
+===================================================================================================
+Name: nlopt_nelder_mead
+Optional parameters: ['xtol', 'ftol', 'maxfun']
+Uses boundaries: True
+Description: Nelder-Mead Simplex. Implementation NLOPT: Steven G. Johnson, The NLopt nonlinear-optimization package, http://ab-initio.mit.edu/nlopt.
+===================================================================================================
+Name: sp_nelder_mead
+Optional parameters: ['xtol', 'ftol', 'maxiter', 'maxfun']
+Uses boundaries: False
+Description: Nelder-Mead simplex algorithm. Implemetation: http://docs.scipy.org/doc/scipy-0.16.1/reference/generated/scipy.optimize.fmin.html#scipy.optimize.fmin Ineffective for high dimensional parameter space.
+===================================================================================================
 ```
 
 ```python
