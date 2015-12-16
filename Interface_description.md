@@ -26,7 +26,7 @@ Groups define, which parameter is fitted where. If the user wants to be super-ca
 
 1. Interface first looks at regions and checks what groups were defined for them. If there are more groups for one parameter, Interface clones the parameter in StarList and assigns it a new group. Typically two different wavelength regions have different relative luminosity. When you create StarList you immediately notice that there is only one parameter for each kind, so to add more parameter Interface clones the existing one, but assigns it different group.
 
-2. Second the Interface evaluates each observation and creates radial velocity group for each observation and region. Meaning that if there are two regions within an observed region, a separate radial velocity is fitted for each.  
+2. Second the Interface evaluates each observation and creates radial velocity group for each observation and region. Meaning that if there are two regions within an observed region, a separate radial velocity is set for each.  
 
 In both cases the default behavior can be overridden by setting the groups manually. 
 
@@ -34,4 +34,4 @@ There is a special regime implemented, which allow to fit an arbitrary parameter
 so it has to be specified before the Interface is setup.
 
 # Run a fit
-
+Running a fit is really straightforward.
