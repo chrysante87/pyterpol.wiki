@@ -20,3 +20,7 @@ We have seen how pyterpol wraps the model, observation, wavelength regions and f
 
 From this point pyterpol is ready to plot the comparisons or run the fitting. An example showing how to setup Interface is shown [here](example_setup_Interface).
 
+## How are groups setup
+Groups define, which parameter is fitted there. Interface setups groups using following procedure:
+*
+
