@@ -43,4 +43,26 @@ It is straightforward:
 There are several fitting environments. In general the global ones are at least an order of magnitude slower than local ones, but the likelihood that local minimizer finds the global minimum is low as shows [this example](example_Fitter). To see how is the preceding algorithm implemented, see [example on the fitting](example_fit_Interface).
 
 ## Estimating errors
-A  simple method to estimate the errors using the convergence of fitting engine is developed, but not fully implemented.
+A  simple method to estimate the errors using the convergence of fitting engine is developed, but not fully implemented. **The idea behind the error estimation is following:** 
+* If the fit was correct, the resulting ch-square would have chi-square distribution, whose shape is dependent on the number of degrees of freedom *df. 
+* **Our model is generally incorrect**, therefore our result will not yield correct chi-square. 
+* We estimate three *sigma confidence interval for a chi-square distribution having the same *df as our model.
+* We get the ratio *r between the minimal and maximal value of the confidence interval (df+h/df-h).
+* We assume that even if the absolute chi-square values are incorrect the shape of its distribution is correct and that the minimal limit is reached with the minimization algorithm. 
+* We assume that all results found with minimization engine lying within interval (*min, *min x *r) are correct results. The error bars of parameters are then estimated as minimal and maximal value of each parameter within this interval.
+
+## Writing the result
+Usually we are comfortable with three results: 1) a set of parameters minimizing the chi-square, 2) uncertainties, 3) corresponding synthetic spectra. 
+
+1. A set of the optimal parameters can be written, by calling method save of the Interface class. This method writes down representation of the class. Later we can get back to work by using the load method of the Interface. **A method which would write down the optimal parameters is still missing.**  
+2. Not implemeted.
+3. Synthetic spectra for each region, component and group can be written with the method **write_synthetic_spectra** of the class Interface.
+
+## Plotting the result
+Interface is able to plot several types of images (each has a dedicated method), which may help us in the investigation of the binary and the result of fitting. The method are following.
+1. **plot_all_comparison** - plots all eligible comparisons.
+2. **plot_convergence** - plots convergence of the minimization engine, both parameters and chi-square.
+3. **plot_covariances** - plots covariance and variance based on the convergence of the minimizer.
+
+
+
