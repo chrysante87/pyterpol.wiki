@@ -40,7 +40,7 @@ It is straightforward:
 * choose a fitting engine and optionally set engine-specific parameters.
 * run the fit.
 
-There are several fitting environments. In general the global ones are at least an order of magnitude slower than local ones, but the likelihood that local minimizer finds the global minimum is low as shows [this example](example_Fitter). To see how is the preceding algorithm implemented, see [example on the fitting](example_fit_Interface).
+There are several fitting environments. In general the global ones are at least an order of magnitude slower than local ones, but the likelihood that local minimizer finds the global minimum is low as shows [this example](example_Fitter). To see how is the preceding algorithm carried out in pyterpol, see [example on the fitting](example_fit_Interface).
 
 ## Estimating errors
 A  simple method to estimate the errors using the convergence of fitting engine is developed, but not fully implemented. **The idea behind the error estimation is following:** 
@@ -60,9 +60,10 @@ Usually we are comfortable with three results: 1) a set of parameters minimizing
 
 ## Plotting the result
 Interface is able to plot several types of images (each has a dedicated method), which may help us in the investigation of the binary and the result of fitting. The method are following.
-1. **plot_all_comparison** - plots all eligible comparisons.
-2. **plot_convergence** - plots convergence of the minimization engine, both parameters and chi-square.
-3. **plot_covariances** - plots covariance and variance based on the convergence of the minimizer.
+
+1. **plot_all_comparison** - plots all eligible comparisons.  
+2. **plot_convergence** - plots convergence of the minimization engine, both parameters and chi-square.  
+3. **plot_covariances** - plots covariance and variance based on the convergence of the minimizer.  
 
 
 
