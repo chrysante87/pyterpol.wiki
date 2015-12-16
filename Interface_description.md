@@ -12,6 +12,7 @@ We have seen how pyterpol wraps the model, observation, wavelength regions and f
 3. Run setting up and you are good to go.
 
 ## What does setting up mean?
+When you run setup Interface does following things in the background:
 * Correctly read or create groups, because we will have one parameter (say effective temperature) as many times as many groups were defined for it.
 * Create a SyntheticGrid for each spectral region. Having one grid with very long spectra is unfortunately more time and memory demanding.
 * Create a Synthetic spectrum for each region and component.
