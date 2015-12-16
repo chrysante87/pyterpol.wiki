@@ -40,7 +40,7 @@ It is straightforward:
 * choose a fitting engine and optionally set engine-specific parameters.
 * run the fit.
 
-There are several fitting environments. In general the global ones are at least an order of magnitude slower than local ones, but the likelihood that local minimizer finds the global minimum is low as shows [this example](example_Fitter).
+There are several fitting environments. In general the global ones are at least an order of magnitude slower than local ones, but the likelihood that local minimizer finds the global minimum is low as shows [this example](example_Fitter). To see how is the preceding algorithm implemented, see [example on the fitting](example_fit_Interface).
 
 ## Estimating errors
-A  simple method to estimate the errors using the convergence of fitting engine is developed.
+A  simple method to estimate the errors using the convergence of fitting engine is developed, but not fully implemented.
