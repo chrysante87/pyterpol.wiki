@@ -95,7 +95,11 @@ x = np.linspace(-10, 10, 200)
 plt.plot(x, [func([v]) for v in x], 'k-', label='func(x)')
 plt.plot(fitter.result, func(fitter.result), 'ro')
 plt.ylim(-100, 100)
+plt.xlabel('x')
+plt.ylabel('f(x)')
+plt.legend()
 plt.savefig('result_nm.png')
+plt.close()
 ```
 
 ![](https://github.com/chrysante87/pyterpol/blob/master/pyterpol_examples/Fitter/result_nm.png)
@@ -125,6 +129,9 @@ x = np.linspace(-10, 10, 200)
 plt.plot(x, [func([v]) for v in x], 'k-', label='func(x)')
 plt.plot(fitter.result, func(fitter.result), 'ro')
 plt.ylim(-100, 100)
+plt.xlabel('x')
+plt.ylabel('f(x)')
+plt.legend()
 plt.savefig('result_de.png')
 ```
 
