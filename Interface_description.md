@@ -9,4 +9,4 @@ We have seen how pyterpol wraps the model, observation, wavelength regions and f
     * **order** - number of spectra that participate on interpolation in one parameter. By default it is set to two.
     * **step** - wavelength step. By default it is set to minimal step of the observed spectra divided by two.
     * **padding** - the synthetic spectrum has to be shifted in RV when it is compared to the observed spectrum. Extracting synthetic spectra from the grid to exactly match the fitted regions is dangerous. Therefore each synthetic spectrum is extracted longer on each side by several Angstroms. The default value is 20.
-  See [description the synthetic grid](Implementation_interpolatio). 
+  See [description the synthetic grid](Implementation_interpolation). 
