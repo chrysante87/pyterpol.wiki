@@ -17,5 +17,5 @@
     + [Defining model](example_StarList)
     + [Setting up regions](example_RegionList)
     + [Attaching observations](example_ObservedList)
-    + [Chossing a fitting environment](example_Fitter)
+    + [Choosing a minimizer](example_Fitter)
   
