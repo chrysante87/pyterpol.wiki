@@ -71,6 +71,8 @@ print fitter
 ```
 
 ```
+Fitter: nlopt_nelder_mead optional_arguments: {'ftol': 1e-06}
+Initial parameters:(x, group): (-5.0, None); 
 ```
 
 ```python
@@ -84,6 +86,7 @@ print "func(%s) = %s" % (fitter.result, func(fitter.result))
 ```
 
 ```
+func([-1.76513672]) = -22.9070618623
 ```
 
 ```python
@@ -94,6 +97,9 @@ plt.plot(fitter.result, func(fitter.result), 'ro')
 plt.ylim(-100, 100)
 plt.savefig('result_nm.png')
 ```
+
+![](https://github.com/chrysante87/pyterpol/blob/master/pyterpol_examples/Fitter/result_nm.png)
+
 ```python
 # We see that the minimizer failed to find the global minimum
 # it is not very unusual if we have similar minima.
@@ -110,6 +116,7 @@ print "func(%s) = %s" % (fitter.result, func(fitter.result))
 ```
 
 ```
+func([ 3.88896939]) = -34.2180308984
 ```
 
 ```python
@@ -121,6 +128,8 @@ plt.ylim(-100, 100)
 plt.savefig('result_de.png')
 ```
 
+![](https://github.com/chrysante87/pyterpol/blob/master/pyterpol_examples/Fitter/result_nm.png)
+
 ```python
 # The simplex was faster, but converged only
 # locally where the differential evolution
@@ -131,4 +140,6 @@ print "T(differential_evolution) = %s" % str(dt2)
 ```
 
 ```
+T(simplex) = 0.00023889541626
+T(differential_evolution) = 0.00367403030396
 ```
