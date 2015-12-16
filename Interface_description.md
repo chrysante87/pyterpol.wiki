@@ -21,7 +21,7 @@ When you run setup Interface does following things in the background:
 
 From this point pyterpol is ready to plot the comparisons or run the fitting. An example showing how to setup Interface is shown [here](example_setup_Interface).
 
-## How are groups setup
+## How are groups setup?
 Groups define, which parameter is fitted where. If the user wants to be super-cautious, he or she should set them up manually. A more lazy user can take advantage of the default behavior of Interface, which is following: 
 
 1. Interface first looks at regions and checks what groups were defined for them. If there are more groups for one parameter, Interface clones the parameter in StarList and assigns it a new group. Typically two different wavelength regions have different relative luminosity. When you create StarList you immediately notice that there is only one parameter for each kind, so to add more parameter Interface clones the existing one, but assigns it different group.
@@ -31,5 +31,7 @@ Groups define, which parameter is fitted where. If the user wants to be super-ca
 In both cases the default behavior can be overridden by setting the groups manually. 
 
 There is a special regime implemented, which allow to fit an arbitrary parameter separately to each spectrum, while keeping the remaining ones common for the spectra. This regime overrides the default group assignment, 
-so it has to be specified before the Interface is setup.   
+so it has to be specified before the Interface is setup.
+
+# Run a fit
 
