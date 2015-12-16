@@ -3,9 +3,18 @@ We have seen how pyterpol wraps the model, observation, wavelength regions and f
 
 # Setting up the interface
 
-1. Set up StarList and RegionList. It is not mandatory to set up the Fitter and the ObservedList. Fitter can be set up with one line later. ObservedList has to be attached only if we need want to fit. Otherwise we are allowed to produce only the synthetic spectra.  
-2. (Optional) set properties of grids (see [description the synthetic grid](Implementation_interpolation).). These are:
+1. Set up StarList. It is not mandatory to set up the RegionList, the Fitter and the ObservedList. Fitter can be set up with one line later. ObservedList has to be attached only if we need want to fit. Otherwise we are allowed to produce only the synthetic spectra. RegionList can be omitted only if ObservedList was attached - than pyterpol will create regions with length equal to length of the spectra. 
+2. (Optional) set properties of grids (see [description the synthetic grid](Implementation_interpolation)). These are:
     * **mode** - defines the grid that will be used.
     * **order** - number of spectra that participate on interpolation in one parameter. By default it is set to two.
     * **step** - wavelength step. By default it is set to minimal step of the observed spectra divided by two.
-    * **padding** - the synthetic spectrum has to be shifted in RV when it is compared to the observed spectrum. Extracting synthetic spectra from the grid to exactly match the fitted regions is dangerous. Therefore each synthetic spectrum is extracted longer on each side by several Angstroms. The default value is 20. 
+    * **padding** - the synthetic spectrum has to be shifted in RV when it is compared to the observed spectrum. Extracting synthetic spectra from the grid to exactly match the fitted regions is dangerous. Therefore each synthetic spectrum is extracted longer on each side by several Angstroms. The default value is 20.
+3. Run setting up and you are good to go.
+
+## What does setting up mean?
+It means to:
+* Correctly read or create groups, because we will have one parameter (say effective temperature) as many times as many groups were defined for it.
+* Create a SyntheticGrid for each spectral region. Having one grid with very long spectra is unfortunately more time and memory demanding.
+* Create a Synthetic spectrum for each region and component.
+* Create a list of eligible comparisons.
+
