@@ -18,4 +18,5 @@
     + [Setting up regions](example_RegionList)
     + [Attaching observations](example_ObservedList)
     + [Choosing a minimizer](example_Fitter)
+    + [Interface - setup](example_setup_Interface)
   
