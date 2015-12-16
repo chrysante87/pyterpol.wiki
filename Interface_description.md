@@ -33,5 +33,14 @@ In both cases the default behavior can be overridden by setting the groups manua
 There is a special regime implemented, which allow to fit an arbitrary parameter separately to each spectrum, while keeping the remaining ones common for the spectra. This regime overrides the default group assignment, 
 so it has to be specified before the Interface is setup.
 
-# Run a fit
-Running a fit is really straightforward.
+# Running a fit
+It is straightforward:
+* flag parameters that you want to fit as fitted.
+* for these parameters set initial values and boundaries (vmin and vmax). **Setting boundaries is crucial**, because pyterpol will end with an error if the fitter travels outside the grid. 
+* choose a fitting engine and optionally set engine-specific parameters.
+* run the fit.
+
+There are several fitting environments. In general the global ones are at least an order of magnitude slower than local ones, but the likelihood that local minimizer finds the global minimum is low as shows [this example](example_Fitter).
+
+## Estimating errors
+A  simple method to estimate the errors using the convergence of fitting engine is developed.
