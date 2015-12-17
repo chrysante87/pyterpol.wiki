@@ -24,4 +24,5 @@
 
 [Real life examples]()
 * [HD81357](example_hd81357)
+* [V746 Cas](example_v746cas)
   
