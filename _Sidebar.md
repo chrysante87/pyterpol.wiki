@@ -20,6 +20,7 @@
     + [Choosing a minimizer](example_Fitter)
     + [Interface - setup](example_setup_Interface)
     + [Interface - fit](example_fit_Interface)
+    + [Interface - plot](example_plot_Interface)
 
 [Real life examples]()
 * [HD81357](example_hd81357)
