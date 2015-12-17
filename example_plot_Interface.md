@@ -69,6 +69,8 @@ itf.plot_all_comparisons()
 ![](https://github.com/chrysante87/pyterpol/blob/master/pyterpol_examples/Interface/output/b_wmin_6330_wmax_6375.png)
 ![](https://github.com/chrysante87/pyterpol/blob/master/pyterpol_examples/Interface/output/c_wmin_6330_wmax_6375.png)
 ![](https://github.com/chrysante87/pyterpol/blob/master/pyterpol_examples/Interface/output/a_wmin_6500_wmax_6600.png)
+![](https://github.com/chrysante87/pyterpol/blob/master/pyterpol_examples/Interface/output/b_wmin_6500_wmax_6600.png)
+![](https://github.com/chrysante87/pyterpol/blob/master/pyterpol_examples/Interface/output/c_wmin_6500_wmax_6600.png)
 ```python
 # we may want to export the synthetic spectra
 # we can write one component in one region -
