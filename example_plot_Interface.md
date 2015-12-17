@@ -83,17 +83,24 @@ itf.write_synthetic_spectra()
 
 # convergence can be plotted - by default chi^2.
 itf.plot_convergence(figname='convergence_chi.png')
-
+```
+![](https://github.com/chrysante87/pyterpol/blob/master/pyterpol_examples/Interface/output/convergence_chi.png)
+```
 # interface plots the data from the fit log, so it is
 # better to save it - also even if our model/fitlog changed
 # we can still plot the convergence, stored witihn a fitlog
 itf.plot_convergence(parameter='all', f='fit.log', figname='convergence_parameters.png')
-
+```
+![](https://github.com/chrysante87/pyterpol/blob/master/pyterpol_examples/Interface/output/convergence_parameters.png)
+```python
 # and we can also plot covariance, which will tell us
 # what is the uncertainty of the fit - we are interested in rv
 # This will plot covariances between rvs for group 1s
 itf.plot_covariances(parameters=['rv'], groups=[1], figname='rv_g_1')
-
+```
+![](https://github.com/chrysante87/pyterpol/blob/master/pyterpol_examples/Interface/output/rv_g_1.png)
+```python
 # Again it is not necessary to us the registered fitlog
 itf.plot_covariances(f='fit.log', parameters=['rv'], groups=[2], figname='rv_g_2')
 ```
+![](https://github.com/chrysante87/pyterpol/blob/master/pyterpol_examples/Interface/output/rv_g_2.png)
