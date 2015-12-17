@@ -4,8 +4,8 @@
 * [Method](Method_interpolation)  
 * [Usage](Implementation_interpolation)  
 * [Examples]()  
-    + [SyntheticSpectrum](example_SyntheticSpectrum)
-    + [SyntheticGrid](example_SyntheticGrid)      
+    + [Synthetic spectrum](example_SyntheticSpectrum)
+    + [Grid of synthetic spectra](example_SyntheticGrid)      
 
 [Interface](Interface_main)
 * [Model](StarList)
