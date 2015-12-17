@@ -61,10 +61,12 @@ Initial parameters:
 """
 
 # first we would like to see how our comparisons look like
-# naming the figures using 'figname' is not madatory, nut
+# naming the figures using 'figname' is not mandatory, nut
 # it is advised.
 itf.plot_all_comparisons()
+```
 
+```
 # we may want to export the synthetic spectra
 # we can write one component in one region -
 # this will export a synthetic spectrum for each
