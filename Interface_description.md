@@ -67,6 +67,6 @@ Interface is able to plot several types of images (each has a dedicated method),
 2. **plot_convergence** - plots convergence of the minimization engine, both parameters and chi-square. It is constructed from the fitting log.
 3. **plot_covariances** - plots covariance and variance based on the convergence of the minimizer. (Co)variance is estimated with the procedure described in paragraph 'Estimating errors'. It is constructed from the fitting log.
 
-An Example showing the different plots [here](example_fit_Interface).
+An example showing the different plots [here](example_fit_Interface).
 
 
