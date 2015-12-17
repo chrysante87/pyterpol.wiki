@@ -126,15 +126,24 @@ itf.plot_all_comparisons(figname='finalfit')
 ```
 ![](https://github.com/chrysante87/pyterpol/blob/master/pyterpol_examples/disentangled_spectra_fitting/hd81357/finalfit_DE_red02_n.dat_wmin_6324_wmax_6424.png)
 ![](https://github.com/chrysante87/pyterpol/blob/master/pyterpol_examples/disentangled_spectra_fitting/hd81357/finalfit_DE_blue02_n.dat_wmin_4380_wmax_4497.png)
+
 ```python
 # 10) Export the disentangle spectra
 itf.write_synthetic_spectra(outputname='final_spectra')
 
 # 11) Have a look how everything converged
 itf.plot_convergence(figname='covergence_hd81357.png')
+```
 
+![](https://github.com/chrysante87/pyterpol/blob/master/pyterpol_examples/disentangled_spectra_fitting/hd81357/covergence_hd81357.png)
+
+```python 
 # 12) Have look at uncertainty of the fit
 itf.plot_covariances(nbin=20, parameters=['lr', 'teff', 'vrot', 'logg'])
 ```
-
-
+![](https://github.com/chrysante87/pyterpol/blob/master/pyterpol_examples/disentangled_spectra_fitting/hd81357/p_lr_c_secondary_g_1_p_lr_c_secondary_g_0.png)
+![](https://github.com/chrysante87/pyterpol/blob/master/pyterpol_examples/disentangled_spectra_fitting/hd81357/p_teff_c_secondary_g_0_p_lr_c_secondary_g_0.png)
+![](https://github.com/chrysante87/pyterpol/blob/master/pyterpol_examples/disentangled_spectra_fitting/hd81357/p_teff_c_secondary_g_0_p_lr_c_secondary_g_1.png)
+![](https://github.com/chrysante87/pyterpol/blob/master/pyterpol_examples/disentangled_spectra_fitting/hd81357/p_vrot_c_secondary_g_0_p_lr_c_secondary_g_0.png)
+![](https://github.com/chrysante87/pyterpol/blob/master/pyterpol_examples/disentangled_spectra_fitting/hd81357/p_vrot_c_secondary_g_0_p_lr_c_secondary_g_1.png)
+![](https://github.com/chrysante87/pyterpol/blob/master/pyterpol_examples/disentangled_spectra_fitting/hd81357/p_vrot_c_secondary_g_0_p_teff_c_secondary_g_0.png)
