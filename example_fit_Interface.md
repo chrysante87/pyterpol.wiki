@@ -158,7 +158,9 @@ itf.plot_all_comparisons(figname='final_nm')
 ![](https://github.com/chrysante87/pyterpol/blob/master/pyterpol_examples/Interface/fit/final_nm_b_wmin_6330_wmax_6375.png)
 ![](https://github.com/chrysante87/pyterpol/blob/master/pyterpol_examples/Interface/fit/final_nm_c_wmin_6330_wmax_6375.png)
 ![](https://github.com/chrysante87/pyterpol/blob/master/pyterpol_examples/Interface/fit/final_nm_a_wmin_6500_wmax_6600.png)
+![]
 (https://github.com/chrysante87/pyterpol/blob/master/pyterpol_examples/Interface/fit/final_nm_b_wmin_6500_wmax_6600.png)
+![]
 (https://github.com/chrysante87/pyterpol/blob/master/pyterpol_examples/Interface/fit/final_nm_c_wmin_6500_wmax_6600.png)
 ```python
 # It is not surprising that the fitting failed - Why?!
@@ -185,7 +187,9 @@ itf.plot_all_comparisons(figname='final_de')
 ![](https://github.com/chrysante87/pyterpol/blob/master/pyterpol_examples/Interface/fit/final_de_b_wmin_6330_wmax_6375.png)
 ![](https://github.com/chrysante87/pyterpol/blob/master/pyterpol_examples/Interface/fit/final_de_c_wmin_6330_wmax_6375.png)
 ![](https://github.com/chrysante87/pyterpol/blob/master/pyterpol_examples/Interface/fit/final_de_a_wmin_6500_wmax_6600.png)
+![]
 (https://github.com/chrysante87/pyterpol/blob/master/pyterpol_examples/Interface/fit/final_de_b_wmin_6500_wmax_6600.png)
+![]
 (https://github.com/chrysante87/pyterpol/blob/master/pyterpol_examples/Interface/fit/final_de_c_wmin_6500_wmax_6600.png)
 ```python
 # The message here is that before one really tries
