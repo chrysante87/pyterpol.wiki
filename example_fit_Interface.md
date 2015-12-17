@@ -153,7 +153,13 @@ Final chi-square (nlopt_nelder_mead): 144433.598816
 
 # and plot everything
 itf.plot_all_comparisons(figname='final_nm')
+```
+![](https://github.com/chrysante87/pyterpol/blob/master/pyterpol_examples/Interface/fit/final_nm_a_wmin_6330_wmax_6375.png)
+![](https://github.com/chrysante87/pyterpol/blob/master/pyterpol_examples/Interface/fit/final_nm_b_wmin_6330_wmax_6375.png)
+![](https://github.com/chrysante87/pyterpol/blob/master/pyterpol_examples/Interface/fit/final_nm_c_wmin_6330_wmax_6375.png)
+![](https://github.com/chrysante87/pyterpol/blob/master/pyterpol_examples/Interface/fit/final_nm_a_wmin_6500_wmax_6600.png)
 
+```python
 # It is not surprising that the fitting failed - Why?!
 # for radial velocities one is in general far from the
 # global minimum - the variation can ce high, so
