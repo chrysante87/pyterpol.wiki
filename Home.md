@@ -16,4 +16,4 @@ There are two types of demonstrations in this section: 1) Technical examples sho
 
 ## Applications on real data
 * [HD81357](example_hd81357)  
-* [HD81357](example_V746Cas)  
+* [V746Cas](example_V746Cas)  
