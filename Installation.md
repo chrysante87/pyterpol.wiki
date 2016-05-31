@@ -1,9 +1,10 @@
 # Installation
 To install pyterpol under Linux:  
+
 1. Download the code either by downloading zipped file, or by using Git: 
 **git clone https://github.com/chrysante87/pyterpol.git**.
 
-2. Add the address of pyterpol main directory to the PYTHONPATH enviromental variable. In linux you need to add the following line to the ".bashrc" directory located in your home address: 
+2. Add pyterpol to the PYTHONPATH enviromental variable. In linux you need to add the following line to the ".bashrc" directory located in your home address: 
 **export PYTHONPATH="${PYTHONPATH}:$ADDRESS"**, 
 where $ADDRESS is the path to directory containing the cloned repository.
 
