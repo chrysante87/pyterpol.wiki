@@ -5,8 +5,8 @@ To install pyterpol under Linux:
 
 2. Add the address of pyterpol main directory to the PYTHONPATH enviromental variable. In linux you need to add the following line to the ".bashrc" directory located in your home address: 
 **export PYTHONPATH="${PYTHONPATH}:$ADDRESS"**, 
-
 where $ADDRESS is the path to directory containing the cloned repository.
+
 3. Setup the synthetic grids according to [these instructions](Implementation_interpolation).  
 
 # Prerequesities
