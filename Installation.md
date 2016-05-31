@@ -5,9 +5,11 @@ To install pyterpol under Linux:
 3. Setup the synthetic grids according to [these instructions](Implementation_interpolation).  
 
 # Prerequesities
-* python 2.6.\*/2.7.\*
-* scipy 0.15.1 and higher
-* numpy
-* matplotlib
-* nlopt
+* [AstroPy](www.astropy.org)
+* [emcee](http://dan.iel.fm/emcee/current/user/install/)
+* [matplotlib](http://matplotlib.org/users/installing.html)
+* [NLopt](http://ab-initio.mit.edu/wiki/index.php/NLopt)
+* [NumPy](http://www.scipy.org/scipylib/download.html)
+* [python 2.6.\*/2.7.\*](https://www.python.org/)
+* [SciPy 0.15.1 and higher](http://www.scipy.org/scipylib/download.html)
 
