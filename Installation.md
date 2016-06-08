@@ -12,7 +12,7 @@ where $ADDRESS is the path to directory containing the cloned repository.
 
 # Prerequesities
 * [AstroPy](www.astropy.org)
-* [Corner](http://corner.readthedocs.io/en/stable/install.html#using-pip)
+* [Corner](http://corner.readthedocs.io/en/stable/install.html#using-pip) (Easiest installation is with [pip](https://pip.pypa.io/en/stable/))
 * [emcee](http://dan.iel.fm/emcee/current/user/install/)
 * [matplotlib](http://matplotlib.org/users/installing.html)
 * [NLopt](http://ab-initio.mit.edu/wiki/index.php/NLopt)
